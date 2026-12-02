@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Rubik', 'Heebo', system-ui, sans-serif;
+    --font-sans: 'Heebo', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #1B1915;
+    color: #F3EFE6;
+    user-select: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes terrarium-bob {
+  0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+  50% { transform: translateY(-1.8px) rotate(1.5deg); }
+}
+
+@keyframes terrarium-flutter {
+  0%, 100% { transform: scale(1) rotate(-2deg); }
+  25% { transform: scale(1.05, 0.95) rotate(1.5deg); }
+  50% { transform: scale(0.98, 1.03) rotate(-1deg); }
+  75% { transform: scale(1.04, 0.96) rotate(2deg); }
+}
+
+@keyframes terrarium-scurry {
+  0%, 100% { transform: translateX(0px) rotate(0deg); }
+  25% { transform: translateX(-1.2px) rotate(-2.5deg); }
+  75% { transform: translateX(1.2px) rotate(2.5deg); }
+}
+
+.anim-terrarium-ant {
+  animation: terrarium-scurry 1.15s ease-in-out infinite;
+}
+
+.anim-terrarium-crawl {
+  animation: terrarium-bob 2.3s ease-in-out infinite;
+}
+
+.anim-terrarium-wing {
+  animation: terrarium-flutter 0.52s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1B1915;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3B362E;
+  border-radius: 3px;
+}

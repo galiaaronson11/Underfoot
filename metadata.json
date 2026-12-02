@@ -1,0 +1,6 @@
+{
+  "name": "גן החרקים — סטודיו ציור חי",
+  "description": "סטודיו ציור דמוי פוטושופ בקונספט גן חיות וחרקים חיים: כל נקודה ותנועת יד הופכות לחרקים נעים לפי צבע.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
